@@ -1,0 +1,29 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Kazuma",
+            "email": "kazuma@konosuba.com",
+            "password": "password123"
+        },
+        {
+            "id": 2,
+            "name": "Aqua",
+            "email": "aqua@konosuba.com",
+            "password": "password123"
+        },
+        {
+            "id": 3,
+            "name": "Admin",
+            "email": "admin@animestore.com",
+            "password": "admin123"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Explosion Spell",
+            "price": 9999
+        }
+    ]
+}
